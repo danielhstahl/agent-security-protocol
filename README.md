@@ -10,7 +10,7 @@ To provide a common language for the different levels that an agent harness may 
 
 * Consumers of AI need not worry about LLM inputs/outputs.  While privacy concerns are valid, that is a matter of security/trust that consumers have with LLM providers, not with the LLM itself.  LLM providers obviously do have to worry about outputs, but this protocol is not for them.
 * Consumers of AI need to worry about what agents do with the LLM output.  Action taken is where the security risk resides.
-* AI will always circumvent non-deterministic guardrails.  Pache day-zero exploitable vulnerabilites (a real concern!) the way to secure agents is via deterministic boundaries.  You cannot prompt agents to be secure.
+* AI will always circumvent non-deterministic guardrails.  Pace day-zero exploitable vulnerabilites (a real concern!) the way to secure agents is via deterministic boundaries.  You cannot prompt agents to be secure.
 
 ## Levels
 
@@ -41,7 +41,7 @@ Remaining risks:
 * While still prone to prompt injection, the attack surface is seriously constrained
 
 ### Level 3:  Level 2 + Agent has no direct internet access
-An isolated Agent is much less prone to prompt injection (untrusted internet sites) or to exfiltration if a malicous prompt is brought into context.  The Agent may still have indirect internet access through (eg) a code MCP that has access to pypi or npm but would not be able to directly download and execute that code.  An Agent could also proxy through a web-search or email MCP.
+An isolated Agent is much less prone to prompt injection (untrusted internet sites) or to exfiltration if a malicous prompt is brought into context.  The Agent may still have indirect internet access through (eg) a code MCP that has access to pypi or npm but would not be able to directly download and execute that code.  An Agent could also proxy through a web-search or email MCP.  Credentials to any external service is stored in the Proxy or MCP rather than accessible by the Agent.
 
 Remaining risks:
 * Such an agent is exploitable by undiscovered/unpatched vulnerabilities
