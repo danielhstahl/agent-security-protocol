@@ -4,7 +4,7 @@ This repository lists the different levels of agent security.
 
 ## Purpose
 
-To provide a common language for the different levels that an agent harness may achieve.  It is not intended to be a benchmark.  Different use cases require differing levels of security.  This protocol is NOT for LLM providers themselves.
+To provide a common language for the different security maturity levels that an agent harness may achieve.  This is a taxonomy.  It is not intended to be opinionated on the correct level of security.  Different use cases require differing levels of security.  This protocol is NOT for LLM providers themselves.
 
 ## Assumptions
 
